@@ -12,9 +12,9 @@ import java.util.List;
 
 public class PersonaAdapter extends RecyclerView.Adapter<PersonaAdapter.PersonaViewHolder> {
     //ЛАБА3
-    private List<Persona> personaList;
+    private List<Character> personaList;
 
-    public PersonaAdapter(List<Persona> personaList) {
+    public PersonaAdapter(List<Character> personaList) {
         this.personaList = personaList;
     }
 
@@ -28,7 +28,7 @@ public class PersonaAdapter extends RecyclerView.Adapter<PersonaAdapter.PersonaV
 
     @Override
     public void onBindViewHolder(@NonNull PersonaViewHolder holder, int position) {
-        Persona persona = personaList.get(position);
+        Character persona = personaList.get(position);
         holder.productNameTextView.setText(persona.getName());
         holder.lconImageView.setImageResource(persona.getImageResource());
         holder.imageView2.setImageResource(persona.getImageResource2());
